@@ -1,4 +1,4 @@
-const API_BASE_URL = (import.meta.env.VITE_API_URL || 'https://healthcare-technology.onrender.com').replace(/\/+$/, '');
+const API_BASE_URL = 'https://healthcare-technology.onrender.com/api';
 
 function buildHeaders(token, extraHeaders = {}) {
   const headers = { ...extraHeaders };
